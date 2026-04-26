@@ -1,13 +1,13 @@
 ## Aeronautics
 ### Analog transmission
-#### getOverrideGearRatio()
+#### getOverrideGearRatio
 ```lua
 function getOverrideGearRatio() -> number
 ```
 Returns:
 - gear_ratio(number), range: [0, 1], -1 when gear ratio is not overridden
 
-
+#### setOverrideGearRatio
 
 ```lua
 function setOverrideGearRatio(ratio)
